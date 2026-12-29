@@ -11,8 +11,8 @@ Desenvolvo firmware em C/C++ para STM32 e ESP32, com FreeRTOS, controle e integr
 | Repositório | O que tem |
 | --- | --- |
 | [esp32-learning-path](https://github.com/siriacfreitas/esp32-learning-path) | FreeRTOS (filas, mutex, semáforos, deadlock, event groups) e componentes ESP-IDF para NVS, SPIFFS, cartão SD e LittleFS |
-| [Ativs_ESP32](https://github.com/siriacfreitas/Ativs_ESP32) | Projetos com interrupções, ADC, PCNT, UART, SPI e um controlador PI de velocidade para motor CC |
-| [STM32_Egit](https://github.com/siriacfreitas/STM32_Egit) | Exemplos comentados para a Nucleo-F446RE: GPIO, ADC, UART, I2C e cartão SD com FatFs |
+| [esp32-projects](https://github.com/siriacfreitas/esp32-projects) | Projetos com interrupções, ADC, PCNT, UART, SPI e um controlador PI de velocidade para motor CC |
+| [stm32-nucleo-examples](https://github.com/siriacfreitas/stm32-nucleo-examples) | Exemplos comentados para a Nucleo-F446RE: GPIO, ADC, UART, I2C e cartão SD com FatFs |
 
 ## Pesquisa
 
