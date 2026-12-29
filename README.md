@@ -1,16 +1,25 @@
-## Hi there 👋
+# Síria Freitas
 
-<!--
-**siriacfreitas/siriacfreitas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Firmware, sistemas embarcados e pesquisa.** Estudante de Engenharia Mecatrônica na UFRN, em Natal, RN.
 
-Here are some ideas to get you started:
+Desenvolvo firmware em C/C++ para STM32 e ESP32, com FreeRTOS, controle e integração de sensores. Hoje sou bolsista de iniciação científica no CUBS, projeto de nanossatélite da UFRN, onde trabalho com drivers e aplicações para o computador de bordo. Também participo do Grupo de Pesquisa em Hardware (GPH).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Página de apresentação](https://siriacfreitas.github.io) · [LinkedIn](https://www.linkedin.com/in/siriafreitas)
+
+## Repositórios em destaque
+
+| Repositório | O que tem |
+| --- | --- |
+| [esp32-learning-path](https://github.com/siriacfreitas/esp32-learning-path) | FreeRTOS (filas, mutex, semáforos, deadlock, event groups) e componentes ESP-IDF para NVS, SPIFFS, cartão SD e LittleFS |
+| [Ativs_ESP32](https://github.com/siriacfreitas/Ativs_ESP32) | Projetos com interrupções, ADC, PCNT, UART, SPI e um controlador PI de velocidade para motor CC |
+| [STM32_Egit](https://github.com/siriacfreitas/STM32_Egit) | Exemplos comentados para a Nucleo-F446RE: GPIO, ADC, UART, I2C e cartão SD com FatFs |
+
+## Pesquisa
+
+- **Controle de motor CC não linear:** PID embarcado no ESP32-S3, trabalho apresentado no Congresso Brasileiro de Automática (CBA) 2026.
+- **Localização indoor:** Wi-Fi, BLE e FreeRTOS para estimar posição a partir do RSSI. Artigo em andamento.
+- **Kit didático com Arduino Nano:** trabalho publicado nos Anais do IDEIA 2025.
+
+## Ferramentas
+
+C, C++, ESP-IDF, FreeRTOS, STM32CubeIDE, I2C, SPI, UART, CAN, MQTT, KiCad, EasyEDA e Onshape.
